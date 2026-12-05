@@ -1,24 +1,29 @@
 ### Josiah Davis
 
-Developer in St. Kitts and Nevis. I build ML systems, self-hosted infrastructure, and tooling for coding agents.
+Software engineer and independent AI researcher based in St. Kitts and Nevis. I work on applied machine learning, backend systems, and self-hosted infrastructure.
 
-**Now:** [Sargasso](https://sargasso.earth), sargassum detection and 48-hour coastal forecasting for St. Kitts and Nevis from satellite and ocean data. Research log: [Sargasso-Research](https://github.com/Jstarzz/Sargasso-Research).
+**Current research:** [Sargasso](https://sargasso.earth) — satellite-based sargassum detection, drift forecasting, and coastal-risk assessment. I develop and evaluate models against historical observations and baseline forecasts.
 
-**Work:** AI and infrastructure for NDHIS (local model serving, backend integration, server operations).
+**Professional work:** Software engineering for NDHIS, including backend integration, local AI serving, infrastructure, and system reliability.
 
-#### Projects
+#### Selected personal projects
 
-| Project | What it is |
+| Project | What I built |
 | --- | --- |
-| [WhatSave](https://github.com/Jstarzz/WhatSave) | Browser extension that bulk-downloads media from WhatsApp Web chats. On the Chrome, Firefox and Edge stores. |
-| [slop-obliterator](https://github.com/Jstarzz/slop-obliterator) | Claude Code plugin with rendered audits that catch default-looking AI-generated UI. |
-| [skillshop](https://github.com/Jstarzz/skillshop) | Routes coding agents to a small set of engineering playbooks instead of loading 157 skills into context. |
-| [ebay-search-mcp](https://github.com/Jstarzz/ebay-search-mcp) | Read-only MCP server for product search across eBay, Amazon, AliExpress and Best Buy. |
-| [web-scraper](https://github.com/Jstarzz/web-scraper) | Self-hosted Go scraper with a Postgres job queue and scalable workers; the fallback behind the MCP above. |
-| [claude-meter](https://github.com/Jstarzz/claude-meter) | Per-person Claude Code usage accounting for teams sharing accounts over SSH. |
-| [homelab](https://github.com/Jstarzz/homelab) | Overview of my home lab: self-hosting, monitoring, local AI. |
+| [Sargasso](https://sargasso.earth) · [Research archive](https://github.com/Jstarzz/Sargasso-Research) | Applied ML research for coastal sargassum forecasting, with documented experiments, evaluation methods, results and limitations. |
+| [WhatSave](https://github.com/Jstarzz/WhatSave) | MIT-licensed browser extension for bulk downloading WhatsApp Web media. Available on [Chrome](https://chromewebstore.google.com/detail/whatsave/adfogoknhlpeimmpgpgmoifmbjeboghk), [Firefox](https://addons.mozilla.org/firefox/addon/whatsave/) and [Edge](https://microsoftedge.microsoft.com/addons/detail/obfgahgppjfldighpfohcpahmlioaelf). |
+| [Homelab](https://github.com/Jstarzz/homelab) | Personal infrastructure for virtualization, network management, observability, self-hosted services and local AI inference. |
+| [Hardware Procurement MCP](https://github.com/Jstarzz/ebay-search-mcp) · [Go scraper](https://github.com/Jstarzz/web-scraper) | Read-only multi-provider product search, deterministic request filtering, compact model responses and a self-hosted scraping backend. |
 
-Go, Python, TypeScript. Proxmox, Docker, Tailscale.
+#### Developer tooling
+
+- [claude-meter](https://github.com/Jstarzz/claude-meter) — self-hosted usage accounting in Go using OpenTelemetry and SQLite.
+- [slop-obliterator](https://github.com/Jstarzz/slop-obliterator) — coding-agent tooling for design decisions and rendered UI audits.
+- [skillshop](https://github.com/Jstarzz/skillshop) — on-demand engineering playbooks that reduce the context overhead of large skill catalogs.
+
+**Languages:** Go, Python, TypeScript, C/C++.
+
+**Interests:** efficient AI inference, ML evaluation, systems programming, networking, distributed infrastructure, and developer tooling.
 
 [josiah.runs-on.dev](https://josiah.runs-on.dev)
 
