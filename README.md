@@ -30,6 +30,6 @@ Software engineer and independent AI researcher based in St. Kitts and Nevis. I 
 #### Pull request activity
 
 <!-- PR_STATS_START -->
-![Merged PRs authored](https://img.shields.io/badge/Merged%20PRs%20Authored-1641-2ea44f?style=for-the-badge)
-![PRs personally merged](https://img.shields.io/badge/PRs%20Personally%20Merged-2001-0969da?style=for-the-badge)
+![Merged PRs authored](https://img.shields.io/badge/Merged%20PRs%20Authored-1665-2ea44f?style=for-the-badge)
+![PRs personally merged](https://img.shields.io/badge/PRs%20Personally%20Merged-2025-0969da?style=for-the-badge)
 <!-- PR_STATS_END -->
